@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "takportal-verified",
-  "serial": 202611301201,
-  "tag": "2.0.43",
-  "commit": "aa1ce8a3d12a2e95294da6bfac58c282015837a6",
-  "gate": 1524,
-  "expires": "2027-02-28",
+  "serial": 202612051802,
+  "tag": "2.1.5",
+  "commit": "5923d67c907842ac55e08ceba3308db82a0a78a6",
+  "gate": 1617,
+  "expires": "2027-03-05",
   "held": [],
-  "marketplace_version": "1.0.11"
+  "marketplace_version": "1.3.8"
 }
