@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 202612140829,
+  "serial": 202612171500,
   "entries": [
     {
       "prefix": "etl-active911",
@@ -464,19 +464,19 @@
     {
       "prefix": "etl-dji-flight-hub",
       "name": "DJI FlightHub 2",
-      "description": "Polls the DJI FlightHub 2 OpenAPI for aircraft, dock, and remote controller locations and posts them to the map as Cursor-on-Target.",
+      "description": "Polls the DJI FlightHub 2 OpenAPI for aircraft, dock, and remote controller locations and posts them to the map as Cursor-on-Target. After you create the layer, set its Timeout to 900 seconds by hand. The catalog compute value is not applied to layers.",
       "source": "dfpc-coe/etl-dji-flight-hub",
-      "ref": "v1.10.0",
-      "sha": "a713bb336c52aaf5614aadb36014c99c440bb9ce",
-      "version": "1.10.0",
+      "ref": "v1.12.0",
+      "sha": "3fc80221ae38890b9b5bbcad55681054509582e5",
+      "version": "1.12.0",
       "author": "COE",
       "community": false,
       "logo": null,
-      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-dji-flight-hub/a713bb336c52aaf5614aadb36014c99c440bb9ce/README.md",
+      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-dji-flight-hub/3fc80221ae38890b9b5bbcad55681054509582e5/README.md",
       "repo_url": "https://github.com/dfpc-coe/etl-dji-flight-hub",
       "compute": {
         "memory": 512,
-        "timeout": 60
+        "timeout": 900
       },
       "flags": {
         "schedule": true,
@@ -486,7 +486,7 @@
         "installable": true
       },
       "has_capabilities": true,
-      "reviewed": "2026-11-17 /module-scan"
+      "reviewed": "2026-12-16 ops #2328 security review"
     },
     {
       "prefix": "etl-drone-sense",
