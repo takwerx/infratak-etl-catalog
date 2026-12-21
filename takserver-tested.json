@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "takserver-tested",
-  "serial": 202611250206,
-  "version": "5.8-RELEASE105",
-  "tested": "2026-11-25",
+  "serial": 202612210714,
+  "version": "5.9-RELEASE39",
+  "tested": "2026-12-21",
   "installs": true,
   "updates": true,
-  "evidence": "ops #1119, fresh install fi-20261124-223343, update fi-20261125-012431",
-  "expires": "2027-02-23"
+  "evidence": "ops #2432, fresh install fi-20261218-070429, update fi-20261221-062908",
+  "expires": "2027-03-21"
 }
