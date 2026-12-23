@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 202612211714,
+  "serial": 202612230648,
   "entries": [
     {
       "prefix": "etl-active911",
@@ -1115,12 +1115,12 @@
       "description": "Ingests map objects from a shared CalTopo map, or the live Shared Locations of a CalTopo Team Account, and posts them to the map. Optionally forwards TAK positions to CalTopo Trackable Devices and creates a CalTopo Map in a Team Account for every CoreEvent created.",
       "source": "clptak/etl-caltopo",
       "ref": "deploy",
-      "sha": "3df8f15fe53ebefb1accae3f00044c00e1a6ad91",
+      "sha": "3d8ad1767d61afb8e51ae240e54ed468dd66224a",
       "version": "5.19.1",
       "author": "Paul (clptak)",
       "community": true,
-      "logo": "https://raw.githubusercontent.com/clptak/etl-caltopo/3df8f15fe53ebefb1accae3f00044c00e1a6ad91/logo.png",
-      "readme": "https://raw.githubusercontent.com/clptak/etl-caltopo/3df8f15fe53ebefb1accae3f00044c00e1a6ad91/README.md",
+      "logo": "https://raw.githubusercontent.com/clptak/etl-caltopo/3d8ad1767d61afb8e51ae240e54ed468dd66224a/logo.png",
+      "readme": "https://raw.githubusercontent.com/clptak/etl-caltopo/3d8ad1767d61afb8e51ae240e54ed468dd66224a/README.md",
       "repo_url": "https://github.com/clptak/etl-caltopo",
       "compute": {
         "memory": 512,
@@ -1135,7 +1135,7 @@
       },
       "has_capabilities": true,
       "note": "Fork of COE CalTopo: adds TAK->CalTopo Mission Sync, PLI forwarding to CalTopo Trackable Devices, and CalTopo App Tracks as live positions. Pinned to a branch SHA because the fork has no release tag yet.",
-      "reviewed": "2026-11-08 /module-scan"
+      "reviewed": "2026-12-22 /module-scan (ops #2578; tree-identical to 3df8f15 except one doc line)"
     },
     {
       "prefix": "etl-traccar",
