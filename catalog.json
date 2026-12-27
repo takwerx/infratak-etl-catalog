@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 202612252115,
+  "serial": 202612261907,
   "entries": [
     {
       "prefix": "etl-active911",
@@ -1143,12 +1143,12 @@
       "description": "Reads the devices and last positions from a Traccar server and posts each device to the map as a marker. The user picks the channel in CloudTAK.",
       "source": "takwerx/etl-traccar",
       "ref": "main",
-      "sha": "b9ff5576333d5eb29b5f587377e200c40570c2d0",
+      "sha": "4f6600d59b5462745c2fd25fcdc226b7587695ab",
       "version": "0.1.0",
       "author": "takwerx",
       "community": true,
       "logo": null,
-      "readme": "https://raw.githubusercontent.com/takwerx/etl-traccar/b9ff5576333d5eb29b5f587377e200c40570c2d0/README.md",
+      "readme": "https://raw.githubusercontent.com/takwerx/etl-traccar/4f6600d59b5462745c2fd25fcdc226b7587695ab/README.md",
       "repo_url": "https://github.com/takwerx/etl-traccar",
       "compute": {
         "memory": 512,
@@ -1162,7 +1162,7 @@
         "installable": true
       },
       "has_capabilities": true,
-      "reviewed": "2026-12-17 /module-scan (ops #2227)"
+      "reviewed": "2026-12-26 /module-scan (ops #2750; tree-identical to b9ff557 except one README line)"
     }
   ]
 }
