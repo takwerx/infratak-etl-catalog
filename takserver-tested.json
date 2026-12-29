@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "kind": "takserver-tested",
-  "serial": 202612290508,
+  "serial": 202612291251,
   "version": "5.9-RELEASE43",
   "tested": "2026-12-29",
   "installs": true,
@@ -10,6 +10,14 @@
   "security": true,
   "expires": "2027-03-29",
   "lines": [
+    {
+      "version": "5.8-RELEASE116",
+      "tested": "2026-12-29",
+      "installs": true,
+      "updates": true,
+      "evidence": "ops #2852, fresh install fi-20261229-065250, update fi-20261229-065038",
+      "security": true
+    },
     {
       "version": "5.9-RELEASE43",
       "tested": "2026-12-29",
