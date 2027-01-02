@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "serial": 202612291828,
+  "serial": 202701012032,
   "entries": [
     {
       "prefix": "etl-active911",
       "name": "Active 911",
       "description": "Active 911 is a service that provides real-time emergency dispatch information to first responders. Alerts are written to CloudTAK Events with the responders of each alert as Assignments.",
       "source": "dfpc-coe/etl-active911",
-      "ref": "v4.18.0",
-      "sha": "ab671a918c619f7c6656347dd41f1528ee245df3",
-      "version": "4.18.0",
+      "ref": "v4.20.1",
+      "sha": "a7f1a3ee6ed3c28384dd6468f7e4eed583f5c67a",
+      "version": "4.20.1",
       "author": "COE",
       "community": false,
-      "logo": "https://raw.githubusercontent.com/dfpc-coe/etl-active911/ab671a918c619f7c6656347dd41f1528ee245df3/logo.png",
-      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-active911/ab671a918c619f7c6656347dd41f1528ee245df3/README.md",
+      "logo": "https://raw.githubusercontent.com/dfpc-coe/etl-active911/a7f1a3ee6ed3c28384dd6468f7e4eed583f5c67a/logo.png",
+      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-active911/a7f1a3ee6ed3c28384dd6468f7e4eed583f5c67a/README.md",
       "repo_url": "https://github.com/dfpc-coe/etl-active911",
       "compute": {
         "memory": 256,
@@ -27,7 +27,7 @@
         "installable": true
       },
       "has_capabilities": true,
-      "reviewed": "2026-12-29 diff review (ops #2973; jsonata swapped for @tak-ps/jsonata 2.5.0)",
+      "reviewed": "2027-01-01 diff review (ops #3150)",
       "note": "4.18.0 uses @tak-ps/jsonata 2.5.0, a hardened JSONata. A saved Icon query that calls $eval may now be refused (error D1015). Other Icon queries tested give the same result as 4.17.0."
     },
     {
@@ -143,13 +143,13 @@
       "name": "BRINC",
       "description": "Pulls BRINC UAS drone telemetry into the TAK system and posts drone positions to the map.",
       "source": "dfpc-coe/etl-brinc",
-      "ref": "v1.11.0",
-      "sha": "a12c75a43fa2a533754824b76fb09837b1cfe5ff",
-      "version": "1.11.0",
+      "ref": "v1.12.0",
+      "sha": "9e317f42dfb5fbe42b1bd400990d5758a70468f7",
+      "version": "1.12.0",
       "author": "COE",
       "community": false,
-      "logo": "https://raw.githubusercontent.com/dfpc-coe/etl-brinc/a12c75a43fa2a533754824b76fb09837b1cfe5ff/logo.png",
-      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-brinc/a12c75a43fa2a533754824b76fb09837b1cfe5ff/README.md",
+      "logo": "https://raw.githubusercontent.com/dfpc-coe/etl-brinc/9e317f42dfb5fbe42b1bd400990d5758a70468f7/logo.png",
+      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-brinc/9e317f42dfb5fbe42b1bd400990d5758a70468f7/README.md",
       "repo_url": "https://github.com/dfpc-coe/etl-brinc",
       "compute": {
         "memory": 512,
@@ -163,7 +163,7 @@
         "installable": true
       },
       "has_capabilities": true,
-      "reviewed": "2026-12-25 /module-scan (ops #2720)"
+      "reviewed": "2027-01-01 diff review (ops #3150)"
     },
     {
       "prefix": "etl-buddi",
@@ -494,13 +494,13 @@
       "name": "DroneSense",
       "description": "Ingests drone telemetry from DroneSense and posts aircraft positions to the map.",
       "source": "dfpc-coe/etl-drone-sense",
-      "ref": "v2.18.0",
-      "sha": "a63d8e781a5e38071622917243edd0a0f8ad21df",
-      "version": "2.18.0",
+      "ref": "v2.19.0",
+      "sha": "348b9192e08e0187d7eed3826015ec08da403141",
+      "version": "2.19.0",
       "author": "COE",
       "community": false,
-      "logo": "https://raw.githubusercontent.com/dfpc-coe/etl-drone-sense/a63d8e781a5e38071622917243edd0a0f8ad21df/logo.png",
-      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-drone-sense/a63d8e781a5e38071622917243edd0a0f8ad21df/README.md",
+      "logo": "https://raw.githubusercontent.com/dfpc-coe/etl-drone-sense/348b9192e08e0187d7eed3826015ec08da403141/logo.png",
+      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-drone-sense/348b9192e08e0187d7eed3826015ec08da403141/README.md",
       "repo_url": "https://github.com/dfpc-coe/etl-drone-sense",
       "compute": {
         "memory": 512,
@@ -514,7 +514,7 @@
         "installable": true
       },
       "has_capabilities": true,
-      "reviewed": "2026-12-25 /module-scan (ops #2720)"
+      "reviewed": "2027-01-01 diff review (ops #3150)"
     },
     {
       "prefix": "etl-ensurity",
@@ -737,13 +737,13 @@
       "name": "NASA ACERO",
       "description": "Receives NASA ACERO aircraft and mission data via webhook and posts it to the map.",
       "source": "dfpc-coe/etl-nasa-acero",
-      "ref": "v1.13.0",
-      "sha": "2fcb7ad866e1079a8222a8eee73aed2f453101cc",
-      "version": "1.13.0",
+      "ref": "v1.14.0",
+      "sha": "09d36f00a871f4a9245c8caa280a026b2121196f",
+      "version": "1.14.0",
       "author": "COE",
       "community": false,
-      "logo": "https://raw.githubusercontent.com/dfpc-coe/etl-nasa-acero/2fcb7ad866e1079a8222a8eee73aed2f453101cc/logo.png",
-      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-nasa-acero/2fcb7ad866e1079a8222a8eee73aed2f453101cc/README.md",
+      "logo": "https://raw.githubusercontent.com/dfpc-coe/etl-nasa-acero/09d36f00a871f4a9245c8caa280a026b2121196f/logo.png",
+      "readme": "https://raw.githubusercontent.com/dfpc-coe/etl-nasa-acero/09d36f00a871f4a9245c8caa280a026b2121196f/README.md",
       "repo_url": "https://github.com/dfpc-coe/etl-nasa-acero",
       "compute": {
         "memory": 512,
@@ -757,7 +757,7 @@
         "installable": true
       },
       "has_capabilities": true,
-      "reviewed": "2026-12-25 /module-scan (ops #2720)"
+      "reviewed": "2027-01-01 diff review (ops #3150)"
     },
     {
       "prefix": "etl-optimus",
